@@ -36,6 +36,7 @@ concurrency:
 jobs:
   matrix:
     runs-on: ubuntu-latest
+    if: github.repository == 'flutter/genui'
     outputs:
       matrix: ${{ steps.generate_matrix.outputs.matrix }}
     steps:
