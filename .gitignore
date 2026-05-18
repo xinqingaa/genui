@@ -86,3 +86,6 @@ app.*.map.json
 .vscode/settings.json
 
 **/devtools_options.yaml
+
+# FVM Version Cache
+.fvm/
